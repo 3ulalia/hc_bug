@@ -1,0 +1,4 @@
+(executable
+ (public_name hc_bug)
+ (name main)
+ (libraries hc_bug))
