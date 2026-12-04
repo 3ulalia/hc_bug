@@ -27,8 +27,8 @@ module Loader = struct
     type 'a t = {
       clock : 'a;
       clear : 'a;
+      (* in the "real world" this would be an actual implementation, but we don't need it to be right now *)
       uart_rx : 'a;
-          (* in the "real world" this would be an actual implementation, but we don't need it to be right now *)
       uart_rts : 'a; (* "ready to send" *)
     }
     [@@deriving hardcaml]
